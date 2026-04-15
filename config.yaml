@@ -1,0 +1,74 @@
+# MD Overlay Configuration
+
+# Screen capture settings
+capture:
+  resolution: [1920, 1080]  # Game resolution
+  monitor: 1                 # Monitor number (1 = primary)
+  fps: 1                     # Capture rate for auto-scan
+
+# OCR settings
+ocr:
+  engine: "easyocr"          # "easyocr" or "tesseract"
+  gpu: true                  # Use GPU for EasyOCR
+  confidence_threshold: 0.6  # Minimum OCR confidence
+  card_match_threshold: 70   # Fuzzy match threshold (0-100)
+
+# Overlay settings
+overlay:
+  position: "top-right"      # top-left, top-right, bottom-left, bottom-right
+  width: 350
+  height: 400
+  opacity: 0.85
+  auto_scan: true
+  scan_interval: 5           # Seconds between auto-scans
+
+# Database settings
+database:
+  path: "data/replays.db"
+  min_similarity: 0.3        # Minimum board similarity for matches
+
+# Scraper settings
+scraper:
+  rate_limit: 1.5            # Seconds between requests
+  replays_per_archetype: 50
+  archetypes:
+    - "Snake-Eye"
+    - "Yubel"
+    - "Tenpai Dragon"
+    - "Branded"
+    - "Labrynth"
+    - "Rescue-ACE"
+    - "Purrely"
+    - "Kashtira"
+    - "Runick"
+    - "Spright"
+    - "Tearlaments"
+    - "Marincess"
+    - "Floowandereeze"
+    - "Swordsoul"
+    - "Exosister"
+    - "Salamangreat"
+    - "Sky Striker"
+    - "Eldlich"
+    - "Virtual World"
+    - "Tri-Brigade"
+    - "Phantom Knights"
+    - "Blue-Eyes"
+    - "Dark Magician"
+    - "Hero"
+    - "Dracotail"
+    - "Kewl Tune"
+    - "K9"
+    - "Vanquish Soul"
+    - "K9 Vanquish Soul"
+
+# Hotkeys (Windows key codes)
+hotkeys:
+  toggle_overlay: "ctrl+shift+o"
+  refresh: "ctrl+shift+r"
+  toggle_auto_scan: "ctrl+shift+a"
+
+# Logging
+logging:
+  level: "INFO"
+  file: "logs/overlay.log"

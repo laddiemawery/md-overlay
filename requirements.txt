@@ -1,0 +1,27 @@
+# Duelingbook Scraper
+requests
+beautifulsoup4
+lxml
+selenium
+webdriver-manager
+
+# OCR (using Tesseract - install Tesseract separately)
+pytesseract
+opencv-python-headless
+numpy
+Pillow
+
+# Overlay
+pystray
+
+# Database & Matching
+rapidfuzz
+sqlite-utils
+
+# Screen Capture
+mss
+pyautogui
+
+# Utils
+tqdm
+pyyaml
